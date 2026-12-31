@@ -4,6 +4,12 @@ Aufgabenboard im Kanban-Stil. Aufgaben anlegen, Personen zuweisen, per Ziehen ve
 
 Dies ist meine Kopie des gemeinsamen Projekts. Das Original liegt unter [JoergBechtold/Join](https://github.com/JoergBechtold/Join).
 
+## Demo
+
+[Demo öffnen](https://join-board.el-ezzariba.workers.dev/summary). Sie startet als Gast mit erfundenen Daten. Alles bleibt im geöffneten Tab, die Firebase-Datenbank des Teams wird nicht benutzt.
+
+Den Ersatz für die Datenbank im Ordner `demo` habe ich nachträglich mit Claude gebaut. Der Code des Projekts läuft darin unverändert. `./demo/bauen.sh` baut die Demo nach `dist`.
+
 ## Mein Teil
 
 Von mir stammen 59 der 700 Commits. Gearbeitet habe ich vor allem an:
